@@ -41,17 +41,17 @@ export default defineConfig({
   webServer: [
     {
       // bind the address the tests use: on CI "localhost" can resolve to IPv6 (::1) only
-      command: 'npx vite preview --host 127.0.0.1 --port 4173 --strictPort',
+      command: 'npx vite preview --bypass-lock --host 127.0.0.1 --port 4173 --strictPort',
       url: 'http://127.0.0.1:4173',
       reuseExistingServer: !process.env.CI,
     },
     {
-      command: 'npx vite preview --outDir dist-e2e-supabase --host 127.0.0.1 --port 4174 --strictPort',
+      command: 'npx vite preview --bypass-lock --outDir dist-e2e-supabase --host 127.0.0.1 --port 4174 --strictPort',
       url: 'http://127.0.0.1:4174',
       reuseExistingServer: !process.env.CI,
     },
     {
-      command: 'npx vite preview --outDir dist-coming-soon --host 127.0.0.1 --port 4175 --strictPort',
+      command: 'npx vite preview --bypass-lock --outDir dist-coming-soon --host 127.0.0.1 --port 4175 --strictPort',
       url: 'http://127.0.0.1:4175',
       reuseExistingServer: !process.env.CI,
     },

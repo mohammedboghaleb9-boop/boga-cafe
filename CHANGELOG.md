@@ -4,6 +4,9 @@ One dated line per meaningful change, newest first. Built from `git log`. Hashes
 merge into `main` when one exists). Trivial commits (initial commits, link fixes, review follow-ups) are left out.
 `[branch]` = made on `fix/remediation-3-7`, merged into `main` on 2026-09-30 (901c8af).
 
+## 2026-12-06
+- 2026-12-06 [work/deps-2026-12] Dependabot PR #66 taken (14 minor and patch updates: vite 8.4.0, wrangler 4.169.0, supabase-js 2.119.2, vitest 5.1.2, @playwright/test 1.65.1 ...); `playwright.config.ts` starts the three `vite preview` servers with `--bypass-lock` (Vite 8.4 refuses a second preview for the same root/config/mode); Dependabot now runs monthly; CLAUDE.md: Dependabot PRs do not count as an unmerged branch.
+
 ## 2026-11-15
 - 2026-11-15 [main] PR #62 merged 2026-11-15T17:02Z by Claude with the owner's final approval (merge commit `08c36e00c774cb159bffa258fd6100f3c47252da`, head `f3cf874`); post-merge CI run 43738804892: web, database, e2e, audit 4/4 success; live site serves the build of `08c36e0` from 17:02:50Z (44/44 files byte-identical, SHA-256; Cloudflare deployment record not read); `noindex` (meta + `X-Robots-Tag`) on, `salesOpen` NULL, `vietnam` 10 kg (owner's restock), 0 orders, read 17:03Z. The storefront Edge Function was not redeployed (bundle unchanged).
 - 2026-11-15 [live database, owner's approval] Migration `20261115090000_cod_unconfirmed_expiry` applied on live by Claude: the SQL Editor block unchanged plus one pre-commit md5 check; read back 24 history rows, both function md5s equal to the file's, grants and `search_path` as written; the expiry job ran with it at 09:00, 09:15 and 09:30Z (succeeded). Applied before the merge of PR #62 by the owner's decision (0 orders, sales closed). PR #58 (Dependabot) closed: no security fix in it (`npm audit` 0 on main and on #58), 7 of its 11 bumps already superseded.

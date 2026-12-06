@@ -17,6 +17,7 @@
 - One repository per project. Never create a second repository or a copy of this one without asking the owner.
 - One branch per task. When the task is done and verified: merge into `main` (with the owner's approval), then delete the branch.
 - Never start new work while an unmerged branch exists. Tell the owner first and finish or close that branch.
+- Dependabot pull requests do not count as "an unmerged branch" for the rule above (owner decision 2026-12-06); they are still reviewed and merged only with the owner's approval.
 - Open branches: run `git branch -a` at session start; the owner tracks open branches in Notion. No docs-only commits on main while a branch is open.
 - Start every session with `git branch -a`, then `git log main..<branch>` for each open branch, before reading or changing code.
 - Never merge, force-push, rewrite history or delete a branch with unmerged work without the owner's approval.
